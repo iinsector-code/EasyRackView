@@ -1,5 +1,6 @@
-### EasyRackView is a simple program for visually displaying racks, servers, switches and storages, and the connections between them.
-Written in Python using the Qt5 library
+### EasyRackView
+### Is a simple program for visually displaying racks, servers, switches and storages, and the connections between them.
+Written in Python using the Qt5 library.
 
 ## Features:
 1. Devices can be moved using the mouse, both within racks and between different racks;
@@ -17,3 +18,6 @@ Written in Python using the Qt5 library
 <img width="1437" height="1276" alt="image" src="https://github.com/user-attachments/assets/35b357c6-a410-4564-8b43-129890cb7ec1" />
 <img width="491" height="575" alt="image" src="https://github.com/user-attachments/assets/e4b3d969-c0db-495c-b574-329ed254051d" />
 <img width="704" height="1242" alt="image" src="https://github.com/user-attachments/assets/42838802-9e71-42e9-a74d-1b42ce52800e" />
+
+## Download:
+**https://github.com/iinsector-code/EasyRackView/releases/latest/easyrackview.zip**
