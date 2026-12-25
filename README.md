@@ -20,4 +20,4 @@ Written in Python using the Qt5 library.
 <img width="704" height="1242" alt="image" src="https://github.com/user-attachments/assets/42838802-9e71-42e9-a74d-1b42ce52800e" />
 
 ## Download:
-**https://github.com/iinsector-code/EasyRackView/releases/latest/easyrackview.zip**
+**https://github.com/iinsector-code/EasyRackView/blob/main/releases/latest/easyrackview.zip**
