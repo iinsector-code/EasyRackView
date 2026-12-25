@@ -1,0 +1,298 @@
+<?xml version='1.0' encoding='utf-8'?>
+<datacenter>
+  <rack name="Rack1" location="New York" size="42" comment="">
+    <device name="Server 1" position="41" size="2" comment="Productive ESXi">
+      <lan_ports>
+        <port>1</port>
+        <port>2</port>
+      </lan_ports>
+      <san_ports>
+        <port>1</port>
+        <port>2</port>
+      </san_ports>
+      <interfaces>
+        <interface name="iDrack" proto="HTTPS" ip="192.168.1.1" port="" />
+        <interface name="Esxi Web" proto="HTTPS" ip="192.168.1.1" port="" />
+        <interface name="Esxi SSH" proto="HTTPS" ip="192.168.1.1" port="" />
+      </interfaces>
+    </device>
+    <device name="Storage 1" position="39" size="2" comment="Productive">
+      <lan_ports>
+        <port>1</port>
+        <port>2</port>
+      </lan_ports>
+      <san_ports>
+        <port>1</port>
+        <port>2</port>
+      </san_ports>
+      <interfaces>
+        <interface name="Controller1" proto="HTTPS" ip="192.168.1.1" port="" />
+        <interface name="Controller2" proto="HTTPS" ip="192.168.1.1" port="" />
+        <interface name="Cluster" proto="HTTPS" ip="192.168.1.1" port="" />
+      </interfaces>
+    </device>
+    <device name="UPS 1" position="1" size="3" comment="">
+      <lan_ports>
+        <port>1</port>
+      </lan_ports>
+      <san_ports />
+      <interfaces>
+        <interface name="" proto="HTTPS" ip="192.168.1.1" port="" />
+      </interfaces>
+    </device>
+    <device name="Storage 1 Expansion" position="37" size="2" comment="Productive">
+      <lan_ports />
+      <san_ports />
+      <interfaces />
+    </device>
+    <device name="Tape Library 1" position="33" size="4" comment="Drive 1 sometimes faulties">
+      <lan_ports>
+        <port>1</port>
+      </lan_ports>
+      <san_ports>
+        <port>1</port>
+        <port>2</port>
+      </san_ports>
+      <interfaces>
+        <interface name="" proto="HTTP" ip="192.168.1.1" port="" />
+      </interfaces>
+    </device>
+  </rack>
+  <rack name="Rack2" location="New York" size="42" comment="">
+    <device name="SAN switch 1" position="40" size="1" comment="Productive">
+      <lan_ports>
+        <port>1</port>
+      </lan_ports>
+      <san_ports>
+        <port>1</port>
+        <port>2</port>
+        <port>3</port>
+        <port>4</port>
+        <port>5</port>
+        <port>6</port>
+        <port>7</port>
+        <port>8</port>
+        <port>9</port>
+        <port>10</port>
+        <port>11</port>
+        <port>12</port>
+        <port>13</port>
+        <port>14</port>
+        <port>15</port>
+        <port>16</port>
+      </san_ports>
+      <interfaces>
+        <interface name="" proto="HTTPS" ip="192.168.1.1" port="" />
+      </interfaces>
+    </device>
+    <device name="SAN switch 2" position="39" size="1" comment="Productive">
+      <lan_ports>
+        <port>1</port>
+      </lan_ports>
+      <san_ports>
+        <port>1</port>
+        <port>2</port>
+        <port>3</port>
+        <port>4</port>
+        <port>5</port>
+        <port>6</port>
+        <port>7</port>
+        <port>8</port>
+        <port>9</port>
+        <port>10</port>
+        <port>11</port>
+        <port>12</port>
+        <port>13</port>
+        <port>14</port>
+        <port>15</port>
+        <port>16</port>
+      </san_ports>
+      <interfaces>
+        <interface name="" proto="HTTPS" ip="192.168.1.1" port="" />
+      </interfaces>
+    </device>
+    <device name="Server 2" position="37" size="2" comment="Productive">
+      <lan_ports>
+        <port>1</port>
+        <port>2</port>
+      </lan_ports>
+      <san_ports />
+      <interfaces>
+        <interface name="iLO" proto="HTTPS" ip="192.168.1.1" port="" />
+        <interface name="RDP" proto="HTTPS" ip="192.168.1.1" port="" />
+        <interface name="Web Service" proto="HTTPS" ip="192.168.1.1" port="" />
+      </interfaces>
+    </device>
+    <device name="Server 3" position="35" size="2" comment="Test">
+      <lan_ports>
+        <port>1</port>
+        <port>2</port>
+      </lan_ports>
+      <san_ports />
+      <interfaces>
+        <interface name="IMM" proto="HTTPS" ip="192.168.1.1" port="" />
+        <interface name="SSH" proto="HTTPS" ip="192.168.1.1" port="" />
+      </interfaces>
+    </device>
+    <device name="LAN switch 1" position="41" size="1" comment="Productive">
+      <lan_ports>
+        <port>1</port>
+        <port>2</port>
+        <port>3</port>
+        <port>4</port>
+        <port>5</port>
+        <port>6</port>
+        <port>7</port>
+        <port>8</port>
+        <port>9</port>
+        <port>10</port>
+        <port>11</port>
+        <port>12</port>
+        <port>13</port>
+        <port>14</port>
+        <port>15</port>
+        <port>16</port>
+        <port>17</port>
+        <port>18</port>
+        <port>19</port>
+        <port>20</port>
+        <port>21</port>
+        <port>22</port>
+        <port>23</port>
+        <port>24</port>
+      </lan_ports>
+      <san_ports />
+      <interfaces>
+        <interface name="" proto="HTTPS" ip="192.168.1.1" port="" />
+      </interfaces>
+    </device>
+    <device name="Router 1" position="42" size="1" comment="Internet from provider">
+      <lan_ports>
+        <port>1</port>
+        <port>2</port>
+        <port>3</port>
+        <port>4</port>
+        <port>5</port>
+        <port>6</port>
+        <port>7</port>
+        <port>8</port>
+      </lan_ports>
+      <san_ports />
+      <interfaces>
+        <interface name="External" proto="HTTPS" ip="192.168.1.1" port="" />
+        <interface name="Internal" proto="HTTPS" ip="192.168.1.1" port="" />
+      </interfaces>
+    </device>
+  </rack>
+  <rack name="VMware" location="New York" size="42" comment="Virtual servers">
+    <device name="dc-01" position="39" size="1" comment="Ubuntu 26.10">
+      <lan_ports>
+        <port>1</port>
+      </lan_ports>
+      <san_ports />
+      <interfaces>
+        <interface name="" proto="HTTPS" ip="192.168.1.1" port="" />
+        <interface name="" proto="HTTPS" ip="192.168.1.1" port="" />
+      </interfaces>
+    </device>
+    <device name="sql-01" position="38" size="1" comment="Windows Server 2025 Datacenter">
+      <lan_ports>
+        <port>1</port>
+      </lan_ports>
+      <san_ports />
+      <interfaces>
+        <interface name="" proto="HTTPS" ip="192.168.1.1" port="" />
+      </interfaces>
+    </device>
+    <device name="term-01" position="37" size="1" comment="Power Off. Windows Server 2025 Std">
+      <lan_ports>
+        <port>1</port>
+      </lan_ports>
+      <san_ports />
+      <interfaces>
+        <interface name="" proto="HTTPS" ip="192.168.1.1" port="" />
+      </interfaces>
+    </device>
+    <device name="VCenter Server" position="40" size="1" comment="vCenter Server 9.1.2">
+      <lan_ports>
+        <port>1</port>
+      </lan_ports>
+      <san_ports />
+      <interfaces>
+        <interface name="" proto="HTTPS" ip="192.168.1.1" port="" />
+      </interfaces>
+    </device>
+    <device name="vSwitch0 Server 1" position="42" size="1" comment="vmnic1">
+      <lan_ports>
+        <port>1</port>
+        <port>2</port>
+        <port>3</port>
+        <port>4</port>
+        <port>5</port>
+        <port>6</port>
+        <port>7</port>
+        <port>8</port>
+        <port>9</port>
+        <port>10</port>
+      </lan_ports>
+      <san_ports />
+      <interfaces />
+    </device>
+    <device name="vSwitch1 Server 1" position="41" size="1" comment="vmnic2">
+      <lan_ports>
+        <port>1</port>
+        <port>2</port>
+        <port>3</port>
+        <port>4</port>
+        <port>5</port>
+        <port>6</port>
+        <port>7</port>
+        <port>8</port>
+        <port>9</port>
+        <port>10</port>
+      </lan_ports>
+      <san_ports />
+      <interfaces />
+    </device>
+  </rack>
+  <connections>
+    <connection from="vSwitch0 Server 1" to="sql-01" type="LAN" port1="1" port2="1" />
+    <connection from="vSwitch1 Server 1" to="sql-01" type="LAN" port1="1" port2="2" />
+    <connection from="vSwitch1 Server 1" to="term-01" type="LAN" port1="4" port2="1" />
+    <connection from="SAN switch 1" to="Server 1" type="SAN" port1="1" port2="1" />
+    <connection from="SAN switch 2" to="Server 1" type="SAN" port1="1" port2="2" />
+    <connection from="SAN switch 1" to="Tape Library 1" type="SAN" port1="3" port2="1" />
+    <connection from="SAN switch 2" to="Tape Library 1" type="SAN" port1="3" port2="2" />
+    <connection from="Storage 1" to="SAN switch 1" type="SAN" port1="1" port2="2" />
+    <connection from="Storage 1" to="SAN switch 2" type="SAN" port1="2" port2="2" />
+    <connection from="LAN switch 1" to="Server 1" type="LAN" port1="1" port2="1" />
+    <connection from="LAN switch 1" to="Server 1" type="LAN" port1="2" port2="2" />
+    <connection from="LAN switch 1" to="Storage 1" type="LAN" port1="3" port2="1" />
+    <connection from="LAN switch 1" to="Storage 1" type="LAN" port1="4" port2="2" />
+    <connection from="LAN switch 1" to="Tape Library 1" type="LAN" port1="5" port2="1" />
+    <connection from="LAN switch 1" to="UPS 1" type="LAN" port1="6" port2="1" />
+    <connection from="LAN switch 1" to="SAN switch 1" type="LAN" port1="7" port2="1" />
+    <connection from="LAN switch 1" to="SAN switch 2" type="LAN" port1="8" port2="1" />
+    <connection from="LAN switch 1" to="Server 2" type="LAN" port1="9" port2="1" />
+    <connection from="LAN switch 1" to="Server 2" type="LAN" port1="10" port2="2" />
+    <connection from="LAN switch 1" to="Server 3" type="LAN" port1="11" port2="1" />
+    <connection from="LAN switch 1" to="Server 3" type="LAN" port1="12" port2="2" />
+    <connection from="vSwitch0 Server 1" to="dc-01" type="LAN" port1="2" port2="1" />
+    <connection from="vSwitch0 Server 1" to="VCenter Server" type="LAN" port1="3" port2="1" />
+    <connection from="Server 1" to="vSwitch0 Server 1" type="LAN" port1="1" port2="1" />
+    <connection from="Server 1" to="vSwitch1 Server 1" type="LAN" port1="2" port2="1" />
+    <connection from="Router 1" to="LAN switch 1" type="LAN" port1="1" port2="13" />
+  </connections>
+  <settings>
+    <telnet_timeout>3</telnet_timeout>
+    <language>en</language>
+    <monitor_running>0</monitor_running>
+    <protocol_apps>
+      <protocol name="SSH" path="C:\Program Files (x86)\mRemoteNG\PuTTYNG.exe" port="22" />
+      <protocol name="RDP" path="C:\Windows\System32\mstsc.exe" port="3389" />
+      <protocol name="HTTP" path="C:\Program Files\Google\Chrome\Application\chrome.exe" port="80" />
+      <protocol name="HTTPS" path="C:\Program Files\Google\Chrome\Application\chrome.exe" port="443" />
+      <protocol name="Dell DSM" path="C:\Program Files\Dell\MD Storage Software\MD Storage Manager\client\.exe" port="2463" />
+    </protocol_apps>
+  </settings>
+</datacenter>
